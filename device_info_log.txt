@@ -1,0 +1,70 @@
+Analyzing Higround device interfaces...
+Enumerating all interfaces for VID 0x05AC, PID 0x024F...
+Interface 0:
+  Path: \\?\HID#VID_05AC&PID_024F&MI_01&Col01#9&4f77f95&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}
+  Interface: 1
+  Usage Page: 0xc
+  Usage: 0x1
+  Successfully opened interface 0
+  Manufacturer: SONiX
+  Product: Higround
+  Test write result: -1
+  Error: 0000017C35C11EC0
+
+Interface 1:
+  Path: \\?\HID#VID_05AC&PID_024F&MI_01&Col02#9&4f77f95&0&0001#{4d1e55b2-f16f-11cf-88cb-001111000030}
+  Interface: 1
+  Usage Page: 0x1
+  Usage: 0x80
+  Successfully opened interface 1
+  Manufacturer: SONiX
+  Product: Higround
+  Test write result: -1
+  Error: 0000017C35C12470
+
+Interface 2:
+  Path: \\?\HID#VID_05AC&PID_024F&MI_01&Col04#9&4f77f95&0&0003#{4d1e55b2-f16f-11cf-88cb-001111000030}
+  Interface: 1
+  Usage Page: 0x1
+  Usage: 0x2
+  Successfully opened interface 2
+  Manufacturer: SONiX
+  Product: Higround
+  Test write result: -1
+  Error: 0000017C35C0B430
+
+Interface 3:
+  Path: \\?\HID#VID_05AC&PID_024F&MI_01&Col03#9&4f77f95&0&0002#{4d1e55b2-f16f-11cf-88cb-001111000030}\KBD
+  Interface: 1
+  Usage Page: 0x1
+  Usage: 0x6
+  Successfully opened interface 3
+  Manufacturer: SONiX
+  Product: Higround
+  Test write result: -1
+  Error: 0000017C35C0B6D0
+
+Interface 4:
+  Path: \\?\HID#VID_05AC&PID_024F&MI_01&Col05#9&4f77f95&0&0004#{4d1e55b2-f16f-11cf-88cb-001111000030}
+  Interface: 1
+  Usage Page: 0xffff
+  Usage: 0x1
+  Successfully opened interface 4
+  Manufacturer: SONiX
+  Product: Higround
+  Test write result: -1
+  Error: 0000017C35C125C0
+
+Interface 5:
+  Path: \\?\HID#VID_05AC&PID_024F&MI_00#9&28cebd57&0&0000#{4d1e55b2-f16f-11cf-88cb-001111000030}\KBD
+  Interface: 0
+  Usage Page: 0x1
+  Usage: 0x6
+  Successfully opened interface 5
+  Manufacturer: SONiX
+  Product: Higround
+  Test write result: -1
+  Error: 0000017C35C0B6D0
+
+Total interfaces found: 6
+Device analysis completed

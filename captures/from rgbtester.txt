@@ -1,0 +1,960 @@
+No.     Time           Source                Destination           Protocol Length Info
+      1 0.000000       host                  1.1.0                 USB      36     GET DESCRIPTOR Request DEVICE
+
+Frame 1: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 00 00 00 00 00 00 00 00 00 00 00 00 0b 00   ................
+0010  00 01 00 01 00 80 02 08 00 00 00 00 80 06 00 01   ................
+0020  00 00 12 00                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+      2 0.000000       1.1.0                 host                  USB      46     GET DESCRIPTOR Response DEVICE
+
+Frame 2: 46 bytes on wire (368 bits), 46 bytes captured (368 bits) on interface \\.\USBPcap1, id 0
+USB URB
+DEVICE DESCRIPTOR
+
+0000  1c 00 00 00 00 00 00 00 00 00 00 00 00 00 08 00   ................
+0010  01 01 00 01 00 80 02 12 00 00 00 03 12 01 00 02   ................
+0020  09 00 01 40 e3 05 08 06 70 60 00 01 00 01         ...@....p`....
+
+No.     Time           Source                Destination           Protocol Length Info
+      3 0.000000       host                  1.1.0                 USB      36     GET DESCRIPTOR Request CONFIGURATION
+
+Frame 3: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 00 00 00 00 00 00 00 00 00 00 00 00 0b 00   ................
+0010  00 01 00 01 00 80 02 08 00 00 00 00 80 06 00 02   ................
+0020  00 00 19 00                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+      4 0.000000       1.1.0                 host                  USB      53     GET DESCRIPTOR Response CONFIGURATION
+
+Frame 4: 53 bytes on wire (424 bits), 53 bytes captured (424 bits) on interface \\.\USBPcap1, id 0
+USB URB
+CONFIGURATION DESCRIPTOR
+INTERFACE DESCRIPTOR (0.0): class Hub
+ENDPOINT DESCRIPTOR
+
+0000  1c 00 00 00 00 00 00 00 00 00 00 00 00 00 08 00   ................
+0010  01 01 00 01 00 80 02 19 00 00 00 03 09 02 19 00   ................
+0020  01 01 00 e0 32 09 04 00 00 01 09 00 00 00 07 05   ....2...........
+0030  81 03 01 00 0c                                    .....
+
+No.     Time           Source                Destination           Protocol Length Info
+      5 0.000000       host                  1.1.0                 USB      36     SET CONFIGURATION Request
+
+Frame 5: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0010  00 01 00 01 00 00 02 08 00 00 00 00 00 09 01 00   ................
+0020  00 00 00 00                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+      6 0.000000       1.1.0                 host                  USB      28     SET CONFIGURATION Response
+
+Frame 6: 28 bytes on wire (224 bits), 28 bytes captured (224 bits) on interface \\.\USBPcap1, id 0
+USB URB
+
+0000  1c 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0010  01 01 00 01 00 00 02 00 00 00 00 03               ............
+
+No.     Time           Source                Destination           Protocol Length Info
+      7 0.000000       host                  1.2.0                 USB      36     GET DESCRIPTOR Request DEVICE
+
+Frame 7: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 00 00 00 00 00 00 00 00 00 00 00 00 0b 00   ................
+0010  00 01 00 02 00 80 02 08 00 00 00 00 80 06 00 01   ................
+0020  00 00 12 00                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+      8 0.000000       1.2.0                 host                  USB      46     GET DESCRIPTOR Response DEVICE
+
+Frame 8: 46 bytes on wire (368 bits), 46 bytes captured (368 bits) on interface \\.\USBPcap1, id 0
+USB URB
+DEVICE DESCRIPTOR
+
+0000  1c 00 00 00 00 00 00 00 00 00 00 00 00 00 08 00   ................
+0010  01 01 00 02 00 80 02 12 00 00 00 03 12 01 00 02   ................
+0020  00 00 00 40 ac 05 4f 02 05 01 01 02 00 01         ...@..O.......
+
+No.     Time           Source                Destination           Protocol Length Info
+      9 0.000000       host                  1.2.0                 USB      36     GET DESCRIPTOR Request CONFIGURATION
+
+Frame 9: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 00 00 00 00 00 00 00 00 00 00 00 00 0b 00   ................
+0010  00 01 00 02 00 80 02 08 00 00 00 00 80 06 00 02   ................
+0020  00 00 3b 00                                       ..;.
+
+No.     Time           Source                Destination           Protocol Length Info
+     10 0.000000       1.2.0                 host                  USB      87     GET DESCRIPTOR Response CONFIGURATION
+
+Frame 10: 87 bytes on wire (696 bits), 87 bytes captured (696 bits) on interface \\.\USBPcap1, id 0
+USB URB
+CONFIGURATION DESCRIPTOR
+INTERFACE DESCRIPTOR (0.0): class HID
+HID DESCRIPTOR
+ENDPOINT DESCRIPTOR
+INTERFACE DESCRIPTOR (1.0): class HID
+HID DESCRIPTOR
+ENDPOINT DESCRIPTOR
+
+0000  1c 00 00 00 00 00 00 00 00 00 00 00 00 00 08 00   ................
+0010  01 01 00 02 00 80 02 3b 00 00 00 03 09 02 3b 00   .......;......;.
+0020  02 01 00 a0 32 09 04 00 00 01 03 01 01 00 09 21   ....2..........!
+0030  11 01 00 01 22 4f 00 07 05 81 03 08 00 01 09 04   ...."O..........
+0040  01 00 01 03 01 02 00 09 21 11 01 00 01 22 9e 00   ........!...."..
+0050  07 05 82 03 10 00 01                              .......
+
+No.     Time           Source                Destination           Protocol Length Info
+     11 0.000000       host                  1.2.0                 USB      36     SET CONFIGURATION Request
+
+Frame 11: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0010  00 01 00 02 00 00 02 08 00 00 00 00 00 09 01 00   ................
+0020  00 00 00 00                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+     12 0.000000       1.2.0                 host                  USB      28     SET CONFIGURATION Response
+
+Frame 12: 28 bytes on wire (224 bits), 28 bytes captured (224 bits) on interface \\.\USBPcap1, id 0
+USB URB
+
+0000  1c 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0010  01 01 00 02 00 00 02 00 00 00 00 03               ............
+
+No.     Time           Source                Destination           Protocol Length Info
+     13 0.000000       host                  1.3.0                 USB      36     GET DESCRIPTOR Request DEVICE
+
+Frame 13: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 00 00 00 00 00 00 00 00 00 00 00 00 0b 00   ................
+0010  00 01 00 03 00 80 02 08 00 00 00 00 80 06 00 01   ................
+0020  00 00 12 00                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+     14 0.000000       1.3.0                 host                  USB      46     GET DESCRIPTOR Response DEVICE
+
+Frame 14: 46 bytes on wire (368 bits), 46 bytes captured (368 bits) on interface \\.\USBPcap1, id 0
+USB URB
+DEVICE DESCRIPTOR
+
+0000  1c 00 00 00 00 00 00 00 00 00 00 00 00 00 08 00   ................
+0010  01 01 00 03 00 80 02 12 00 00 00 03 12 01 10 01   ................
+0020  00 00 00 10 51 09 df 16 00 01 01 02 03 01         ....Q.........
+
+No.     Time           Source                Destination           Protocol Length Info
+     15 0.000000       host                  1.3.0                 USB      36     GET DESCRIPTOR Request CONFIGURATION
+
+Frame 15: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 00 00 00 00 00 00 00 00 00 00 00 00 0b 00   ................
+0010  00 01 00 03 00 80 02 08 00 00 00 00 80 06 00 02   ................
+0020  00 00 21 01                                       ..!.
+
+No.     Time           Source                Destination           Protocol Length Info
+     16 0.000000       1.3.0                 host                  USB      317    GET DESCRIPTOR Response CONFIGURATION
+
+Frame 16: 317 bytes on wire (2536 bits), 317 bytes captured (2536 bits) on interface \\.\USBPcap1, id 0
+USB URB
+CONFIGURATION DESCRIPTOR
+INTERFACE DESCRIPTOR (0.0): class Audio
+Class-specific Audio Control Interface Descriptor: Header Descriptor
+Class-specific Audio Control Interface Descriptor: Input terminal descriptor
+Class-specific Audio Control Interface Descriptor: Input terminal descriptor
+Class-specific Audio Control Interface Descriptor: Output terminal descriptor
+Class-specific Audio Control Interface Descriptor: Output terminal descriptor
+Class-specific Audio Control Interface Descriptor: Selector unit descriptor
+Class-specific Audio Control Interface Descriptor: Feature unit descriptor
+Class-specific Audio Control Interface Descriptor: Feature unit descriptor
+Class-specific Audio Control Interface Descriptor: Feature unit descriptor
+Class-specific Audio Control Interface Descriptor: Mixer unit descriptor
+INTERFACE DESCRIPTOR (1.0): class Audio
+INTERFACE DESCRIPTOR (1.1): class Audio
+Class-specific Audio Streaming Interface Descriptor: General AS Descriptor
+Class-specific Audio Streaming Interface Descriptor: Format type descriptor
+ENDPOINT DESCRIPTOR
+Class-specific Audio Streaming Endpoint Descriptor
+INTERFACE DESCRIPTOR (2.0): class Audio
+INTERFACE DESCRIPTOR (2.1): class Audio
+Class-specific Audio Streaming Interface Descriptor: General AS Descriptor
+Class-specific Audio Streaming Interface Descriptor: Format type descriptor
+ENDPOINT DESCRIPTOR
+Class-specific Audio Streaming Endpoint Descriptor
+INTERFACE DESCRIPTOR (3.0): class HID
+HID DESCRIPTOR
+ENDPOINT DESCRIPTOR
+
+0000  1c 00 00 00 00 00 00 00 00 00 00 00 00 00 08 00   ................
+0010  01 01 00 03 00 80 02 21 01 00 00 03 09 02 21 01   .......!......!.
+0020  04 01 00 80 32 09 04 00 00 00 01 01 00 00 0a 24   ....2..........$
+0030  01 00 01 6a 00 02 01 02 0c 24 02 01 01 01 00 02   ...j.....$......
+0040  03 00 00 00 0c 24 02 02 01 02 00 02 03 00 00 00   .....$..........
+0050  09 24 03 06 01 03 00 09 00 09 24 03 07 01 01 00   .$........$.....
+0060  08 00 07 24 05 08 01 0a 00 0d 24 06 09 0f 02 01   ...$......$.....
+0070  00 02 00 02 00 00 0a 24 06 0a 02 01 01 02 02 00   .......$........
+0080  0a 24 06 0d 02 01 01 02 02 00 0e 24 04 0f 02 01   .$.........$....
+0090  0d 02 03 00 00 00 00 00 09 04 01 00 00 01 02 00   ................
+00a0  00 09 04 01 01 01 01 02 00 00 07 24 01 01 01 01   ...........$....
+00b0  00 1d 24 02 01 02 02 10 07 40 1f 00 11 2b 00 80   ..$......@...+..
+00c0  3e 00 22 56 00 00 7d 00 44 ac 00 80 bb 00 09 05   >."V..}.D.......
+00d0  01 0d c8 00 01 00 00 07 25 01 01 00 00 00 09 04   ........%.......
+00e0  02 00 00 01 02 00 00 09 04 02 01 01 01 02 00 00   ................
+00f0  07 24 01 07 01 01 00 1d 24 02 01 02 02 10 07 40   .$......$......@
+0100  1f 00 11 2b 00 80 3e 00 22 56 00 00 7d 00 44 ac   ...+..>."V..}.D.
+0110  00 80 bb 00 09 05 82 05 c8 00 01 00 00 07 25 01   ..............%.
+0120  01 00 00 00 09 04 03 00 01 03 00 00 00 09 21 00   ..............!.
+0130  01 00 01 22 68 00 07 05 87 03 10 00 02            ..."h........
+
+No.     Time           Source                Destination           Protocol Length Info
+     17 0.000000       host                  1.3.0                 USB      36     SET CONFIGURATION Request
+
+Frame 17: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0010  00 01 00 03 00 00 02 08 00 00 00 00 00 09 01 00   ................
+0020  00 00 00 00                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+     18 0.000000       1.3.0                 host                  USB      28     SET CONFIGURATION Response
+
+Frame 18: 28 bytes on wire (224 bits), 28 bytes captured (224 bits) on interface \\.\USBPcap1, id 0
+USB URB
+
+0000  1c 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0010  01 01 00 03 00 00 02 00 00 00 00 03               ............
+
+No.     Time           Source                Destination           Protocol Length Info
+     19 3.754926       host                  1.3.0                 USB      36     GET DESCRIPTOR Request STRING
+
+Frame 19: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 50 60 e4 3c 0b c6 ff ff 00 00 00 00 0b 00   ..P`.<..........
+0010  00 01 00 03 00 80 02 08 00 00 00 00 80 06 01 03   ................
+0020  09 04 02 02                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+     20 3.756835       1.3.0                 host                  USB      40     GET DESCRIPTOR Response STRING
+
+Frame 20: 40 bytes on wire (320 bits), 40 bytes captured (320 bits) on interface \\.\USBPcap1, id 0
+USB URB
+STRING DESCRIPTOR
+
+0000  1c 00 50 60 e4 3c 0b c6 ff ff 00 00 00 00 08 00   ..P`.<..........
+0010  01 01 00 03 00 80 02 0c 00 00 00 03 0c 03 53 00   ..............S.
+0020  4f 00 4e 00 69 00 58 00                           O.N.i.X.
+
+No.     Time           Source                Destination           Protocol Length Info
+     21 3.756861       host                  1.3.0                 USB      36     GET DESCRIPTOR Request STRING
+
+Frame 21: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 e0 24 32 40 0b c6 ff ff 00 00 00 00 0b 00   ...$2@..........
+0010  00 01 00 03 00 80 02 08 00 00 00 00 80 06 02 03   ................
+0020  09 04 02 02                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+     22 3.759837       1.3.0                 host                  USB      46     GET DESCRIPTOR Response STRING
+
+Frame 22: 46 bytes on wire (368 bits), 46 bytes captured (368 bits) on interface \\.\USBPcap1, id 0
+USB URB
+STRING DESCRIPTOR
+
+0000  1c 00 e0 24 32 40 0b c6 ff ff 00 00 00 00 08 00   ...$2@..........
+0010  01 01 00 03 00 80 02 12 00 00 00 03 12 03 48 00   ..............H.
+0020  69 00 67 00 72 00 6f 00 75 00 6e 00 64 00         i.g.r.o.u.n.d.
+
+No.     Time           Source                Destination           Protocol Length Info
+     23 3.760036       host                  1.3.0                 USB      36     GET DESCRIPTOR Request STRING
+
+Frame 23: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 50 20 00 3b 0b c6 ff ff 00 00 00 00 0b 00   ..P .;..........
+0010  00 01 00 03 00 80 02 08 00 00 00 00 80 06 01 03   ................
+0020  09 04 02 02                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+     24 3.762834       1.3.0                 host                  USB      40     GET DESCRIPTOR Response STRING
+
+Frame 24: 40 bytes on wire (320 bits), 40 bytes captured (320 bits) on interface \\.\USBPcap1, id 0
+USB URB
+STRING DESCRIPTOR
+
+0000  1c 00 50 20 00 3b 0b c6 ff ff 00 00 00 00 08 00   ..P .;..........
+0010  01 01 00 03 00 80 02 0c 00 00 00 03 0c 03 53 00   ..............S.
+0020  4f 00 4e 00 69 00 58 00                           O.N.i.X.
+
+No.     Time           Source                Destination           Protocol Length Info
+     25 3.762857       host                  1.3.0                 USB      36     GET DESCRIPTOR Request STRING
+
+Frame 25: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 50 60 e4 3c 0b c6 ff ff 00 00 00 00 0b 00   ..P`.<..........
+0010  00 01 00 03 00 80 02 08 00 00 00 00 80 06 02 03   ................
+0020  09 04 02 02                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+     26 3.765831       1.3.0                 host                  USB      46     GET DESCRIPTOR Response STRING
+
+Frame 26: 46 bytes on wire (368 bits), 46 bytes captured (368 bits) on interface \\.\USBPcap1, id 0
+USB URB
+STRING DESCRIPTOR
+
+0000  1c 00 50 60 e4 3c 0b c6 ff ff 00 00 00 00 08 00   ..P`.<..........
+0010  01 01 00 03 00 80 02 12 00 00 00 03 12 03 48 00   ..............H.
+0020  69 00 67 00 72 00 6f 00 75 00 6e 00 64 00         i.g.r.o.u.n.d.
+
+No.     Time           Source                Destination           Protocol Length Info
+     27 3.862165       host                  1.3.0                 USB      36     GET DESCRIPTOR Request STRING
+
+Frame 27: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 50 60 e4 3c 0b c6 ff ff 00 00 00 00 0b 00   ..P`.<..........
+0010  00 01 00 03 00 80 02 08 00 00 00 00 80 06 01 03   ................
+0020  09 04 02 02                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+     28 3.863834       1.3.0                 host                  USB      40     GET DESCRIPTOR Response STRING
+
+Frame 28: 40 bytes on wire (320 bits), 40 bytes captured (320 bits) on interface \\.\USBPcap1, id 0
+USB URB
+STRING DESCRIPTOR
+
+0000  1c 00 50 60 e4 3c 0b c6 ff ff 00 00 00 00 08 00   ..P`.<..........
+0010  01 01 00 03 00 80 02 0c 00 00 00 03 0c 03 53 00   ..............S.
+0020  4f 00 4e 00 69 00 58 00                           O.N.i.X.
+
+No.     Time           Source                Destination           Protocol Length Info
+     29 3.863862       host                  1.3.0                 USB      36     GET DESCRIPTOR Request STRING
+
+Frame 29: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 e0 24 32 40 0b c6 ff ff 00 00 00 00 0b 00   ...$2@..........
+0010  00 01 00 03 00 80 02 08 00 00 00 00 80 06 02 03   ................
+0020  09 04 02 02                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+     30 3.866833       1.3.0                 host                  USB      46     GET DESCRIPTOR Response STRING
+
+Frame 30: 46 bytes on wire (368 bits), 46 bytes captured (368 bits) on interface \\.\USBPcap1, id 0
+USB URB
+STRING DESCRIPTOR
+
+0000  1c 00 e0 24 32 40 0b c6 ff ff 00 00 00 00 08 00   ...$2@..........
+0010  01 01 00 03 00 80 02 12 00 00 00 03 12 03 48 00   ..............H.
+0020  69 00 67 00 72 00 6f 00 75 00 6e 00 64 00         i.g.r.o.u.n.d.
+
+No.     Time           Source                Destination           Protocol Length Info
+     31 3.867031       host                  1.3.0                 USB      36     GET DESCRIPTOR Request STRING
+
+Frame 31: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 50 60 e4 3c 0b c6 ff ff 00 00 00 00 0b 00   ..P`.<..........
+0010  00 01 00 03 00 80 02 08 00 00 00 00 80 06 01 03   ................
+0020  09 04 02 02                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+     32 3.869829       1.3.0                 host                  USB      40     GET DESCRIPTOR Response STRING
+
+Frame 32: 40 bytes on wire (320 bits), 40 bytes captured (320 bits) on interface \\.\USBPcap1, id 0
+USB URB
+STRING DESCRIPTOR
+
+0000  1c 00 50 60 e4 3c 0b c6 ff ff 00 00 00 00 08 00   ..P`.<..........
+0010  01 01 00 03 00 80 02 0c 00 00 00 03 0c 03 53 00   ..............S.
+0020  4f 00 4e 00 69 00 58 00                           O.N.i.X.
+
+No.     Time           Source                Destination           Protocol Length Info
+     33 3.869849       host                  1.3.0                 USB      36     GET DESCRIPTOR Request STRING
+
+Frame 33: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 e0 24 32 40 0b c6 ff ff 00 00 00 00 0b 00   ...$2@..........
+0010  00 01 00 03 00 80 02 08 00 00 00 00 80 06 02 03   ................
+0020  09 04 02 02                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+     34 3.872833       1.3.0                 host                  USB      46     GET DESCRIPTOR Response STRING
+
+Frame 34: 46 bytes on wire (368 bits), 46 bytes captured (368 bits) on interface \\.\USBPcap1, id 0
+USB URB
+STRING DESCRIPTOR
+
+0000  1c 00 e0 24 32 40 0b c6 ff ff 00 00 00 00 08 00   ...$2@..........
+0010  01 01 00 03 00 80 02 12 00 00 00 03 12 03 48 00   ..............H.
+0020  69 00 67 00 72 00 6f 00 75 00 6e 00 64 00         i.g.r.o.u.n.d.
+
+No.     Time           Source                Destination           Protocol Length Info
+     35 3.872953       host                  1.3.0                 USB      36     GET DESCRIPTOR Request STRING
+
+Frame 35: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 b0 82 27 4b 0b c6 ff ff 00 00 00 00 0b 00   ....'K..........
+0010  00 01 00 03 00 80 02 08 00 00 00 00 80 06 01 03   ................
+0020  09 04 02 02                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+     36 3.875835       1.3.0                 host                  USB      40     GET DESCRIPTOR Response STRING
+
+Frame 36: 40 bytes on wire (320 bits), 40 bytes captured (320 bits) on interface \\.\USBPcap1, id 0
+USB URB
+STRING DESCRIPTOR
+
+0000  1c 00 b0 82 27 4b 0b c6 ff ff 00 00 00 00 08 00   ....'K..........
+0010  01 01 00 03 00 80 02 0c 00 00 00 03 0c 03 53 00   ..............S.
+0020  4f 00 4e 00 69 00 58 00                           O.N.i.X.
+
+No.     Time           Source                Destination           Protocol Length Info
+     37 3.875857       host                  1.3.0                 USB      36     GET DESCRIPTOR Request STRING
+
+Frame 37: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 10 d8 1e 3d 0b c6 ff ff 00 00 00 00 0b 00   .....=..........
+0010  00 01 00 03 00 80 02 08 00 00 00 00 80 06 02 03   ................
+0020  09 04 02 02                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+     38 3.878834       1.3.0                 host                  USB      46     GET DESCRIPTOR Response STRING
+
+Frame 38: 46 bytes on wire (368 bits), 46 bytes captured (368 bits) on interface \\.\USBPcap1, id 0
+USB URB
+STRING DESCRIPTOR
+
+0000  1c 00 10 d8 1e 3d 0b c6 ff ff 00 00 00 00 08 00   .....=..........
+0010  01 01 00 03 00 80 02 12 00 00 00 03 12 03 48 00   ..............H.
+0020  69 00 67 00 72 00 6f 00 75 00 6e 00 64 00         i.g.r.o.u.n.d.
+
+No.     Time           Source                Destination           Protocol Length Info
+     39 3.879451       host                  1.3.0                 USB      36     GET DESCRIPTOR Request STRING
+
+Frame 39: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 50 60 e4 3c 0b c6 ff ff 00 00 00 00 0b 00   ..P`.<..........
+0010  00 01 00 03 00 80 02 08 00 00 00 00 80 06 01 03   ................
+0020  09 04 02 02                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+     40 3.881832       1.3.0                 host                  USB      40     GET DESCRIPTOR Response STRING
+
+Frame 40: 40 bytes on wire (320 bits), 40 bytes captured (320 bits) on interface \\.\USBPcap1, id 0
+USB URB
+STRING DESCRIPTOR
+
+0000  1c 00 50 60 e4 3c 0b c6 ff ff 00 00 00 00 08 00   ..P`.<..........
+0010  01 01 00 03 00 80 02 0c 00 00 00 03 0c 03 53 00   ..............S.
+0020  4f 00 4e 00 69 00 58 00                           O.N.i.X.
+
+No.     Time           Source                Destination           Protocol Length Info
+     41 3.881864       host                  1.3.0                 USB      36     GET DESCRIPTOR Request STRING
+
+Frame 41: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 e0 24 32 40 0b c6 ff ff 00 00 00 00 0b 00   ...$2@..........
+0010  00 01 00 03 00 80 02 08 00 00 00 00 80 06 02 03   ................
+0020  09 04 02 02                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+     42 3.884834       1.3.0                 host                  USB      46     GET DESCRIPTOR Response STRING
+
+Frame 42: 46 bytes on wire (368 bits), 46 bytes captured (368 bits) on interface \\.\USBPcap1, id 0
+USB URB
+STRING DESCRIPTOR
+
+0000  1c 00 e0 24 32 40 0b c6 ff ff 00 00 00 00 08 00   ...$2@..........
+0010  01 01 00 03 00 80 02 12 00 00 00 03 12 03 48 00   ..............H.
+0020  69 00 67 00 72 00 6f 00 75 00 6e 00 64 00         i.g.r.o.u.n.d.
+
+No.     Time           Source                Destination           Protocol Length Info
+     43 3.884989       host                  1.3.0                 USB      36     GET DESCRIPTOR Request STRING
+
+Frame 43: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 50 60 e4 3c 0b c6 ff ff 00 00 00 00 0b 00   ..P`.<..........
+0010  00 01 00 03 00 80 02 08 00 00 00 00 80 06 01 03   ................
+0020  09 04 02 02                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+     44 3.887835       1.3.0                 host                  USB      40     GET DESCRIPTOR Response STRING
+
+Frame 44: 40 bytes on wire (320 bits), 40 bytes captured (320 bits) on interface \\.\USBPcap1, id 0
+USB URB
+STRING DESCRIPTOR
+
+0000  1c 00 50 60 e4 3c 0b c6 ff ff 00 00 00 00 08 00   ..P`.<..........
+0010  01 01 00 03 00 80 02 0c 00 00 00 03 0c 03 53 00   ..............S.
+0020  4f 00 4e 00 69 00 58 00                           O.N.i.X.
+
+No.     Time           Source                Destination           Protocol Length Info
+     45 3.887853       host                  1.3.0                 USB      36     GET DESCRIPTOR Request STRING
+
+Frame 45: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 e0 24 32 40 0b c6 ff ff 00 00 00 00 0b 00   ...$2@..........
+0010  00 01 00 03 00 80 02 08 00 00 00 00 80 06 02 03   ................
+0020  09 04 02 02                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+     46 3.890833       1.3.0                 host                  USB      46     GET DESCRIPTOR Response STRING
+
+Frame 46: 46 bytes on wire (368 bits), 46 bytes captured (368 bits) on interface \\.\USBPcap1, id 0
+USB URB
+STRING DESCRIPTOR
+
+0000  1c 00 e0 24 32 40 0b c6 ff ff 00 00 00 00 08 00   ...$2@..........
+0010  01 01 00 03 00 80 02 12 00 00 00 03 12 03 48 00   ..............H.
+0020  69 00 67 00 72 00 6f 00 75 00 6e 00 64 00         i.g.r.o.u.n.d.
+
+No.     Time           Source                Destination           Protocol Length Info
+     47 3.977734       host                  1.3.0                 USB      36     GET DESCRIPTOR Request STRING
+
+Frame 47: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 b0 82 27 4b 0b c6 ff ff 00 00 00 00 0b 00   ....'K..........
+0010  00 01 00 03 00 80 02 08 00 00 00 00 80 06 01 03   ................
+0020  09 04 02 02                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+     48 3.979835       1.3.0                 host                  USB      40     GET DESCRIPTOR Response STRING
+
+Frame 48: 40 bytes on wire (320 bits), 40 bytes captured (320 bits) on interface \\.\USBPcap1, id 0
+USB URB
+STRING DESCRIPTOR
+
+0000  1c 00 b0 82 27 4b 0b c6 ff ff 00 00 00 00 08 00   ....'K..........
+0010  01 01 00 03 00 80 02 0c 00 00 00 03 0c 03 53 00   ..............S.
+0020  4f 00 4e 00 69 00 58 00                           O.N.i.X.
+
+No.     Time           Source                Destination           Protocol Length Info
+     49 3.979860       host                  1.3.0                 USB      36     GET DESCRIPTOR Request STRING
+
+Frame 49: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 10 d8 1e 3d 0b c6 ff ff 00 00 00 00 0b 00   .....=..........
+0010  00 01 00 03 00 80 02 08 00 00 00 00 80 06 02 03   ................
+0020  09 04 02 02                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+     50 3.982833       1.3.0                 host                  USB      46     GET DESCRIPTOR Response STRING
+
+Frame 50: 46 bytes on wire (368 bits), 46 bytes captured (368 bits) on interface \\.\USBPcap1, id 0
+USB URB
+STRING DESCRIPTOR
+
+0000  1c 00 10 d8 1e 3d 0b c6 ff ff 00 00 00 00 08 00   .....=..........
+0010  01 01 00 03 00 80 02 12 00 00 00 03 12 03 48 00   ..............H.
+0020  69 00 67 00 72 00 6f 00 75 00 6e 00 64 00         i.g.r.o.u.n.d.
+
+No.     Time           Source                Destination           Protocol Length Info
+     51 4.074437       host                  1.3.0                 USB      36     GET DESCRIPTOR Request STRING
+
+Frame 51: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 50 60 e4 3c 0b c6 ff ff 00 00 00 00 0b 00   ..P`.<..........
+0010  00 01 00 03 00 80 02 08 00 00 00 00 80 06 01 03   ................
+0020  09 04 02 02                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+     52 4.075836       1.3.0                 host                  USB      40     GET DESCRIPTOR Response STRING
+
+Frame 52: 40 bytes on wire (320 bits), 40 bytes captured (320 bits) on interface \\.\USBPcap1, id 0
+USB URB
+STRING DESCRIPTOR
+
+0000  1c 00 50 60 e4 3c 0b c6 ff ff 00 00 00 00 08 00   ..P`.<..........
+0010  01 01 00 03 00 80 02 0c 00 00 00 03 0c 03 53 00   ..............S.
+0020  4f 00 4e 00 69 00 58 00                           O.N.i.X.
+
+No.     Time           Source                Destination           Protocol Length Info
+     53 4.075862       host                  1.3.0                 USB      36     GET DESCRIPTOR Request STRING
+
+Frame 53: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 e0 24 32 40 0b c6 ff ff 00 00 00 00 0b 00   ...$2@..........
+0010  00 01 00 03 00 80 02 08 00 00 00 00 80 06 02 03   ................
+0020  09 04 02 02                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+     54 4.078833       1.3.0                 host                  USB      46     GET DESCRIPTOR Response STRING
+
+Frame 54: 46 bytes on wire (368 bits), 46 bytes captured (368 bits) on interface \\.\USBPcap1, id 0
+USB URB
+STRING DESCRIPTOR
+
+0000  1c 00 e0 24 32 40 0b c6 ff ff 00 00 00 00 08 00   ...$2@..........
+0010  01 01 00 03 00 80 02 12 00 00 00 03 12 03 48 00   ..............H.
+0020  69 00 67 00 72 00 6f 00 75 00 6e 00 64 00         i.g.r.o.u.n.d.
+
+No.     Time           Source                Destination           Protocol Length Info
+     55 4.170849       host                  1.3.0                 USB      36     GET DESCRIPTOR Request STRING
+
+Frame 55: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 50 60 e4 3c 0b c6 ff ff 00 00 00 00 0b 00   ..P`.<..........
+0010  00 01 00 03 00 80 02 08 00 00 00 00 80 06 01 03   ................
+0020  09 04 02 02                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+     56 4.172833       1.3.0                 host                  USB      40     GET DESCRIPTOR Response STRING
+
+Frame 56: 40 bytes on wire (320 bits), 40 bytes captured (320 bits) on interface \\.\USBPcap1, id 0
+USB URB
+STRING DESCRIPTOR
+
+0000  1c 00 50 60 e4 3c 0b c6 ff ff 00 00 00 00 08 00   ..P`.<..........
+0010  01 01 00 03 00 80 02 0c 00 00 00 03 0c 03 53 00   ..............S.
+0020  4f 00 4e 00 69 00 58 00                           O.N.i.X.
+
+No.     Time           Source                Destination           Protocol Length Info
+     57 4.172866       host                  1.3.0                 USB      36     GET DESCRIPTOR Request STRING
+
+Frame 57: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 e0 24 32 40 0b c6 ff ff 00 00 00 00 0b 00   ...$2@..........
+0010  00 01 00 03 00 80 02 08 00 00 00 00 80 06 02 03   ................
+0020  09 04 02 02                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+     58 4.175835       1.3.0                 host                  USB      46     GET DESCRIPTOR Response STRING
+
+Frame 58: 46 bytes on wire (368 bits), 46 bytes captured (368 bits) on interface \\.\USBPcap1, id 0
+USB URB
+STRING DESCRIPTOR
+
+0000  1c 00 e0 24 32 40 0b c6 ff ff 00 00 00 00 08 00   ...$2@..........
+0010  01 01 00 03 00 80 02 12 00 00 00 03 12 03 48 00   ..............H.
+0020  69 00 67 00 72 00 6f 00 75 00 6e 00 64 00         i.g.r.o.u.n.d.
+
+No.     Time           Source                Destination           Protocol Length Info
+     59 4.264779       host                  1.3.0                 USB      36     GET DESCRIPTOR Request STRING
+
+Frame 59: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 50 60 e4 3c 0b c6 ff ff 00 00 00 00 0b 00   ..P`.<..........
+0010  00 01 00 03 00 80 02 08 00 00 00 00 80 06 01 03   ................
+0020  09 04 02 02                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+     60 4.266834       1.3.0                 host                  USB      40     GET DESCRIPTOR Response STRING
+
+Frame 60: 40 bytes on wire (320 bits), 40 bytes captured (320 bits) on interface \\.\USBPcap1, id 0
+USB URB
+STRING DESCRIPTOR
+
+0000  1c 00 50 60 e4 3c 0b c6 ff ff 00 00 00 00 08 00   ..P`.<..........
+0010  01 01 00 03 00 80 02 0c 00 00 00 03 0c 03 53 00   ..............S.
+0020  4f 00 4e 00 69 00 58 00                           O.N.i.X.
+
+No.     Time           Source                Destination           Protocol Length Info
+     61 4.266862       host                  1.3.0                 USB      36     GET DESCRIPTOR Request STRING
+
+Frame 61: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 e0 24 32 40 0b c6 ff ff 00 00 00 00 0b 00   ...$2@..........
+0010  00 01 00 03 00 80 02 08 00 00 00 00 80 06 02 03   ................
+0020  09 04 02 02                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+     62 4.269829       1.3.0                 host                  USB      46     GET DESCRIPTOR Response STRING
+
+Frame 62: 46 bytes on wire (368 bits), 46 bytes captured (368 bits) on interface \\.\USBPcap1, id 0
+USB URB
+STRING DESCRIPTOR
+
+0000  1c 00 e0 24 32 40 0b c6 ff ff 00 00 00 00 08 00   ...$2@..........
+0010  01 01 00 03 00 80 02 12 00 00 00 03 12 03 48 00   ..............H.
+0020  69 00 67 00 72 00 6f 00 75 00 6e 00 64 00         i.g.r.o.u.n.d.
+
+No.     Time           Source                Destination           Protocol Length Info
+     63 4.356783       host                  1.3.0                 USB      36     GET DESCRIPTOR Request STRING
+
+Frame 63: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 50 60 e4 3c 0b c6 ff ff 00 00 00 00 0b 00   ..P`.<..........
+0010  00 01 00 03 00 80 02 08 00 00 00 00 80 06 01 03   ................
+0020  09 04 02 02                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+     64 4.358833       1.3.0                 host                  USB      40     GET DESCRIPTOR Response STRING
+
+Frame 64: 40 bytes on wire (320 bits), 40 bytes captured (320 bits) on interface \\.\USBPcap1, id 0
+USB URB
+STRING DESCRIPTOR
+
+0000  1c 00 50 60 e4 3c 0b c6 ff ff 00 00 00 00 08 00   ..P`.<..........
+0010  01 01 00 03 00 80 02 0c 00 00 00 03 0c 03 53 00   ..............S.
+0020  4f 00 4e 00 69 00 58 00                           O.N.i.X.
+
+No.     Time           Source                Destination           Protocol Length Info
+     65 4.358855       host                  1.3.0                 USB      36     GET DESCRIPTOR Request STRING
+
+Frame 65: 36 bytes on wire (288 bits), 36 bytes captured (288 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+0000  1c 00 e0 24 32 40 0b c6 ff ff 00 00 00 00 0b 00   ...$2@..........
+0010  00 01 00 03 00 80 02 08 00 00 00 00 80 06 02 03   ................
+0020  09 04 02 02                                       ....
+
+No.     Time           Source                Destination           Protocol Length Info
+     66 4.361831       1.3.0                 host                  USB      46     GET DESCRIPTOR Response STRING
+
+Frame 66: 46 bytes on wire (368 bits), 46 bytes captured (368 bits) on interface \\.\USBPcap1, id 0
+USB URB
+STRING DESCRIPTOR
+
+0000  1c 00 e0 24 32 40 0b c6 ff ff 00 00 00 00 08 00   ...$2@..........
+0010  01 01 00 03 00 80 02 12 00 00 00 03 12 03 48 00   ..............H.
+0020  69 00 67 00 72 00 6f 00 75 00 6e 00 64 00         i.g.r.o.u.n.d.
+
+No.     Time           Source                Destination           Protocol Length Info
+     67 4.362523       host                  1.3.0                 USBAUDIO 100    SET request
+
+Frame 67: 100 bytes on wire (800 bits), 100 bytes captured (800 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+Frame (100 bytes):
+0000  1c 00 50 80 96 3a 0b c6 ff ff 00 00 00 00 1b 00   ..P..:..........
+0010  00 01 00 03 00 00 02 48 00 00 00 00 21 09 00 03   .......H....!...
+0020  00 00 40 00 00 03 00 00 40 00 01 00 00 00 00 00   ..@.....@.......
+0030  00 00 0f 00 00 00 00 00 aa 55 00 00 00 00 00 00   .........U......
+0040  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0060  00 00 00 00                                       ....
+USB Control (71 bytes):
+0000  09 00 03 00 00 40 00 00 03 00 00 40 00 01 00 00   .....@.....@....
+0010  00 00 00 00 00 0f 00 00 00 00 00 aa 55 00 00 00   ............U...
+0020  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0030  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0040  00 00 00 00 00 00 00                              .......
+
+No.     Time           Source                Destination           Protocol Length Info
+     68 4.364870       1.3.0                 host                  USBAUDIO 28     SET status
+
+Frame 68: 28 bytes on wire (224 bits), 28 bytes captured (224 bits) on interface \\.\USBPcap1, id 0
+USB URB
+
+0000  1c 00 50 80 96 3a 0b c6 ff ff 00 00 00 00 08 00   ..P..:..........
+0010  01 01 00 03 00 00 02 00 00 00 00 03               ............
+
+No.     Time           Source                Destination           Protocol Length Info
+     69 4.385023       host                  1.3.0                 USBAUDIO 100    SET request
+
+Frame 69: 100 bytes on wire (800 bits), 100 bytes captured (800 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+Frame (100 bytes):
+0000  1c 00 50 50 a3 41 0b c6 ff ff 00 00 00 00 1b 00   ..PP.A..........
+0010  00 01 00 03 00 00 02 48 00 00 00 00 21 09 00 03   .......H....!...
+0020  00 00 40 00 00 03 00 00 40 00 05 00 00 00 00 00   ..@.....@.......
+0030  00 00 0f 00 00 00 00 00 aa 55 00 00 00 00 00 00   .........U......
+0040  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0060  00 00 00 00                                       ....
+USB Control (71 bytes):
+0000  09 00 03 00 00 40 00 00 03 00 00 40 00 05 00 00   .....@.....@....
+0010  00 00 00 00 00 0f 00 00 00 00 00 aa 55 00 00 00   ............U...
+0020  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0030  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0040  00 00 00 00 00 00 00                              .......
+
+No.     Time           Source                Destination           Protocol Length Info
+     70 4.386828       1.3.0                 host                  USBAUDIO 28     SET status
+
+Frame 70: 28 bytes on wire (224 bits), 28 bytes captured (224 bits) on interface \\.\USBPcap1, id 0
+USB URB
+
+0000  1c 00 50 50 a3 41 0b c6 ff ff 00 00 00 00 08 00   ..PP.A..........
+0010  01 01 00 03 00 00 02 00 00 00 00 03               ............
+
+No.     Time           Source                Destination           Protocol Length Info
+     71 4.401059       host                  1.3.0                 USBAUDIO 100    SET request
+
+Frame 71: 100 bytes on wire (800 bits), 100 bytes captured (800 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+Frame (100 bytes):
+0000  1c 00 50 60 a4 41 0b c6 ff ff 00 00 00 00 1b 00   ..P`.A..........
+0010  00 01 00 03 00 00 02 48 00 00 00 00 21 09 00 03   .......H....!...
+0020  00 00 40 00 00 03 00 00 40 00 09 00 00 00 00 00   ..@.....@.......
+0030  00 00 0f 00 00 00 00 00 aa 55 00 00 00 00 00 00   .........U......
+0040  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0060  00 00 00 00                                       ....
+USB Control (71 bytes):
+0000  09 00 03 00 00 40 00 00 03 00 00 40 00 09 00 00   .....@.....@....
+0010  00 00 00 00 00 0f 00 00 00 00 00 aa 55 00 00 00   ............U...
+0020  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0030  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0040  00 00 00 00 00 00 00                              .......
+
+No.     Time           Source                Destination           Protocol Length Info
+     72 4.402828       1.3.0                 host                  USBAUDIO 28     SET status
+
+Frame 72: 28 bytes on wire (224 bits), 28 bytes captured (224 bits) on interface \\.\USBPcap1, id 0
+USB URB
+
+0000  1c 00 50 60 a4 41 0b c6 ff ff 00 00 00 00 08 00   ..P`.A..........
+0010  01 01 00 03 00 00 02 00 00 00 00 03               ............
+
+No.     Time           Source                Destination           Protocol Length Info
+     73 4.416804       host                  1.3.0                 USBAUDIO 100    SET request
+
+Frame 73: 100 bytes on wire (800 bits), 100 bytes captured (800 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+Frame (100 bytes):
+0000  1c 00 50 30 b1 45 0b c6 ff ff 00 00 00 00 1b 00   ..P0.E..........
+0010  00 01 00 03 00 00 02 48 00 00 00 00 21 09 00 03   .......H....!...
+0020  00 00 40 00 00 03 00 00 40 00 0d 00 00 00 00 00   ..@.....@.......
+0030  00 00 0f 00 00 00 00 00 aa 55 00 00 00 00 00 00   .........U......
+0040  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0060  00 00 00 00                                       ....
+USB Control (71 bytes):
+0000  09 00 03 00 00 40 00 00 03 00 00 40 00 0d 00 00   .....@.....@....
+0010  00 00 00 00 00 0f 00 00 00 00 00 aa 55 00 00 00   ............U...
+0020  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0030  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0040  00 00 00 00 00 00 00                              .......
+
+No.     Time           Source                Destination           Protocol Length Info
+     74 4.418827       1.3.0                 host                  USBAUDIO 28     SET status
+
+Frame 74: 28 bytes on wire (224 bits), 28 bytes captured (224 bits) on interface \\.\USBPcap1, id 0
+USB URB
+
+0000  1c 00 50 30 b1 45 0b c6 ff ff 00 00 00 00 08 00   ..P0.E..........
+0010  01 01 00 03 00 00 02 00 00 00 00 03               ............
+
+No.     Time           Source                Destination           Protocol Length Info
+     75 4.432811       host                  1.3.0                 USBAUDIO 100    SET request
+
+Frame 75: 100 bytes on wire (800 bits), 100 bytes captured (800 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+Frame (100 bytes):
+0000  1c 00 50 e0 cc 40 0b c6 ff ff 00 00 00 00 1b 00   ..P..@..........
+0010  00 01 00 03 00 00 02 48 00 00 00 00 21 09 00 03   .......H....!...
+0020  00 00 40 00 00 03 00 00 40 00 11 00 00 00 00 00   ..@.....@.......
+0030  00 00 0f 00 00 00 00 00 aa 55 00 00 00 00 00 00   .........U......
+0040  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0050  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0060  00 00 00 00                                       ....
+USB Control (71 bytes):
+0000  09 00 03 00 00 40 00 00 03 00 00 40 00 11 00 00   .....@.....@....
+0010  00 00 00 00 00 0f 00 00 00 00 00 aa 55 00 00 00   ............U...
+0020  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0030  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   ................
+0040  00 00 00 00 00 00 00                              .......
+
+No.     Time           Source                Destination           Protocol Length Info
+     76 4.434818       1.3.0                 host                  USBAUDIO 28     SET status
+
+Frame 76: 28 bytes on wire (224 bits), 28 bytes captured (224 bits) on interface \\.\USBPcap1, id 0
+USB URB
+
+0000  1c 00 50 e0 cc 40 0b c6 ff ff 00 00 00 00 08 00   ..P..@..........
+0010  01 01 00 03 00 00 02 00 00 00 00 03               ............
+
+No.     Time           Source                Destination           Protocol Length Info
+     77 4.459405       host                  1.3.0                 USBAUDIO 100    SET request
+
+Frame 77: 100 bytes on wire (800 bits), 100 bytes captured (800 bits) on interface \\.\USBPcap1, id 0
+USB URB
+Setup Data
+
+Frame (100 bytes):
+0000  1c 00 50 a0 ce 59 0b c6 ff ff 00 00 00 00 1b 00   ..P..Y..........
+0010  00 01 00 03 00 00 02 48 00 00 00 00 21 09 00 03   .......H....!...
+0020  00 00 40 00 00 03 00 00 40 00 80 ff 00 00 80 ff   ..@.....@.......
+0030  00 00 80 ff 00 00 80 ff 00 00 80 ff 00 00 80 ff   ................
+0040  00 00 80 ff 00 00 80 ff 00 00 80 ff 00 00 80 ff   ................
+0050  00 00 80 ff 00 00 80 ff 00 00 80 ff 00 00 80 ff   ................
+0060  00 00 80 ff                                       ....
+USB Control (71 bytes):
+0000  09 00 03 00 00 40 00 00 03 00 00 40 00 80 ff 00   .....@.....@....
+0010  00 80 ff 00 00 80 ff 00 00 80 ff 00 00 80 ff 00   ................
+0020  00 80 ff 00 00 80 ff 00 00 80 ff 00 00 80 ff 00   ................
+0030  00 80 ff 00 00 80 ff 00 00 80 ff 00 00 80 ff 00   ................
+0040  00 80 ff 00 00 80 ff                              .......
+
+No.     Time           Source                Destination           Protocol Length Info
+     78 4.460824       1.3.0                 host                  USBAUDIO 28     SET status
+
+Frame 78: 28 bytes on wire (224 bits), 28 bytes captured (224 bits) on interface \\.\USBPcap1, id 0
+USB URB
+
+0000  1c 00 50 a0 ce 59 0b c6 ff ff 00 00 00 00 08 00   ..P..Y..........
+0010  01 01 00 03 00 00 02 00 00 00 00 03               ............

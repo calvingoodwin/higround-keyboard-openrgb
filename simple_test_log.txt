@@ -1,0 +1,19 @@
+Starting simple hidapi test...
+Calling hid_init()...
+hid_init() returned: 0
+hidapi initialized successfully
+Enumerating HID devices...
+Device 0 - VID: 0x5ac, PID: 0x24f, Product: Higround
+Device 1 - VID: 0x1532, PID: 0xcb, Product: Razer Basilisk V3 35K
+Device 2 - VID: 0x1532, PID: 0xcb, Product: Razer Basilisk V3 35K
+Device 3 - VID: 0x1532, PID: 0xcb, Product: Razer Basilisk V3 35K
+Device 4 - VID: 0x48d, PID: 0x5702, Product: ITE Device
+Device 5 - VID: 0x5ac, PID: 0x24f, Product: Higround
+Device 6 - VID: 0x1532, PID: 0xcb, Product: Razer Basilisk V3 35K
+Device 7 - VID: 0x1038, PID: 0x1290, Product: Arctis Pro Wireless
+Device 8 - VID: 0x1532, PID: 0xcb, Product: Razer Basilisk V3 35K
+Device 9 - VID: 0x1532, PID: 0xcb, Product: Razer Basilisk V3 35K
+Total devices found: 10
+Looking specifically for VID: 0x05AC, PID: 0x024F...
+Found device with VID: 0x05AC, PID: 0x024F!
+Test completed

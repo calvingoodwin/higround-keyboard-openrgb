@@ -1,0 +1,18 @@
+# Ignore large build outputs and third-party binaries
+OpenRGB/
+OpenRGB-Qt-Packages/
+**/build/
+**/bin/
+**/obj/
+*.exe
+*.dll
+*.lib
+*.pdb
+*.obj
+*.user
+*.suo
+.vs/
+*.zip
+*.7z
+*.log
+*.cache
