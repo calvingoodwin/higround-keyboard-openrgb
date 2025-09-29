@@ -1,0 +1,15 @@
+# Build artifacts
+build/
+*.obj
+*.exe
+*.lib
+*.dll
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Visual Studio
+.vscode/
+.vs/
+*.vcxproj*
